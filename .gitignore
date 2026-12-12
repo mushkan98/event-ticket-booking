@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Safeguard: this project never uses SQLite
+*.sqlite3
+
+# Secrets: the real .env must never be committed
+.env
+.env.*
+!.env.example
+
+# Node (used from Phase 5)
+node_modules/
+dist/
+coverage/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+*.log
